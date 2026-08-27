@@ -1,19 +1,27 @@
 # This is my resume!
 
-You can find a *mostly* recently compiled version of my resume in the [releases](https://github.com/dcousineau/resume/releases).
+You can find a _mostly_ recently compiled version of my resume in the [releases](https://github.com/dcousineau/resume/releases).
 
 ## Building the Source
 
-#### Mac Instructions
+Tooling is managed with [mise](https://mise.jdx.dev/). No `sudo`, no system-wide TeX install.
 
-* Install LaTeX. Two options:
-  * **Minimal (~100MB):** Run or see `./setup.sh`
-  * **Full (~4GB, no extra setup):** `brew install --cask mactex-no-gui`
-* Copy `.latexmkrc.dist` to `.latexmkrc`: `cp .latexmkrc.dist .latexmkrc`
-* Compile the resume with `pdflatex resume.tex`.
-* Voila!
+```sh
+mise install      # TinyTeX (TeX Live) + tex-fmt
+mise run setup    # install the LaTeX packages resume.tex needs
+mise run build    # -> resume.pdf
+```
 
-In Linux you just install a full TexLive (just to be safe) and follow the same instructions. For Windows... it's been so long I can be of no help. TexLive for Windows should help you out.
+- `mise run setup` only needs to be re-run after a TinyTeX version bump, since `tlmgr` writes its
+  packages inside mise's install directory.
+- Format the source with `mise run fmt` (`tex-fmt`).
+- Using `latexmk` instead? Copy the config first: `cp .latexmkrc.dist .latexmkrc`
+- Voila!
+
+This should work on Linux too — both TinyTeX and tex-fmt publish Linux builds — though I've only
+tested it on a Mac. If you'd rather not use mise, install a full TeX Live (`brew install --cask
+mactex-no-gui` on a Mac, ~4GB) and run `pdflatex resume.tex` directly. For Windows... it's been so
+long I can be of no help. TeX Live for Windows should help you out.
 
 # License
 

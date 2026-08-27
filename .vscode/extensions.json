@@ -1,6 +1,7 @@
 {
   "recommendations": [
     "EditorConfig.EditorConfig",
-    "james-yu.latex-workshop"
+    "james-yu.latex-workshop",
+    "hverlin.mise-vscode"
   ]
 }

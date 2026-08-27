@@ -1,0 +1,24 @@
+[tools]
+tinytex = "2026.08"
+"ubi:WGUNDERWOOD/tex-fmt" = "0.5.7"
+
+[tasks.setup]
+description = "Install the LaTeX packages resume.tex needs (run once after `mise install`)"
+# Most of these already ship in TinyTeX; tlmgr skips them without downloading, and listing
+# them keeps this an accurate record of what resume.tex requires. Two non-obvious ones:
+#   ec       - soul pulls in EC fonts; without it the build hard-fails on ectt1000
+#   cm-super - Type1 outlines for those EC fonts. Without it pdflatex falls back to METAFONT
+#              bitmaps and embeds Type 3 fonts, which hurts print and ATS text extraction.
+run = """
+tlmgr option repository https://mirror.ctan.org/systems/texlive/tlnet
+tlmgr update --self
+tlmgr install latexmk koma-script geometry setspace xifthen ifmtarg enumitem stackengine hyperref titlesec marvosym soul makecell lastpage ec cm-super
+"""
+
+[tasks.build]
+description = "Build resume.pdf"
+run = "pdflatex -interaction=nonstopmode -halt-on-error resume.tex"
+
+[tasks.fmt]
+description = "Format the LaTeX source"
+run = "tex-fmt resume.tex"

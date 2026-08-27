@@ -1,16 +1,18 @@
-# CLAUDE.md
+# AGENTS.md
 
 This file provides guidance to LLM agents like Claude Code when working with code in this repository.
 
 ## Build
 
 ```bash
-pdflatex resume.tex   # produces resume.pdf
+mise run build   # pdflatex resume.tex -> resume.pdf
 ```
 
-Requires LaTeX. Run `./setup.sh` on Mac, otherwise inform the user that they need to ensure a proper TeX distribution is available and to look at `./setup.sh` for reference.
+Toolchain is managed by [mise](https://mise.jdx.dev/) via `mise.toml` — TinyTeX (providing `pdflatex`/`tlmgr`) and `tex-fmt`. First-time setup is `mise install && mise run setup`; the `setup` task installs the LaTeX packages `resume.tex` needs. `tlmgr` writes into mise's install directory, so `mise run setup` must be re-run after a TinyTeX version bump. No `sudo` anywhere.
 
-Format `.tex`/`.cls` source with `tex-fmt resume.tex` (installed by `setup.sh`).
+If mise is unavailable, the user needs a TeX distribution on `PATH` — point them at `mise.toml`'s `setup` task for the required package list.
+
+Format `.tex`/`.cls` source with `mise run fmt` (`tex-fmt`).
 
 After editing, verify with `pdflatex -interaction=nonstopmode -halt-on-error resume.tex` and check the `Output written ... (N pages...)` line — target keeps the PDF to 2–3 pages.
 
