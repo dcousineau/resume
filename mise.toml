@@ -1,6 +1,6 @@
 [tools]
 tinytex = "2026.08"
-"ubi:WGUNDERWOOD/tex-fmt" = "0.5.7"
+"github:WGUNDERWOOD/tex-fmt" = "0.5.7"
 
 [tasks.setup]
 description = "Install the LaTeX packages resume.tex needs (run once after `mise install`)"

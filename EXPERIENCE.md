@@ -64,7 +64,7 @@ Occupied the Gold Sponsor board seat on behalf of GoDaddy. Worked with other boa
 **Dates:** Jul 2019 – Jul 2020 (1 yr 1 mo)
 **Location:** New York City Metropolitan Area
 
-Lead consumer frontend engineering efforts, focused on encouraging better process and coding discipline. Manage and run the Consumer Platform team, consisting of senior+ engineers, responsible for cross cutting engineering projects and supporting other Consumer Engineering teams. Evaluate and level incoming engineering candidates.
+Lead consumer frontend engineering efforts, focused on encouraging better process and coding discipline. Manage and run the Consumer Platform team — a tiger-team of senior+ engineers responsible for cross-cutting engineering projects and supporting other Consumer Engineering teams. Evaluate and level incoming engineering candidates.
 
 ---
 
@@ -97,7 +97,7 @@ Identified and established engineering organization and process improvements for
 **Dates:** Oct 2017 – Dec 2017 (3 mos)
 **Location:** New York City Metropolitan Area
 
-Led team to emergency repair and scale of a legacy system from struggling to comfortably handling nearly double traffic during Black Friday / Cyber Monday capping at nearly 12,000 HTTP requests per second to database and Redis backed services. Collected feedback and provided year end reviews.
+Got hands-on early and led an emergency team to repair and scale a legacy system — from constant crashing to comfortably handling nearly double prior traffic during Black Friday / Cyber Monday, capping at nearly 12,000 HTTP requests per second to database and Redis backed services. Collected feedback and provided year-end reviews.
 
 ---
 
@@ -106,10 +106,12 @@ Led team to emergency repair and scale of a legacy system from struggling to com
 **Dates:** Feb 2016 – Aug 2017 (1 yr 7 mos)
 **Location:** New York City Metropolitan Area
 
-- Helped hire and lead a team of 7 FE engineers and 3 product-oriented pods to build a robust SPA utilizing React & Redux, deployed via docker to a Mesos+Marathon microservice cluster.
-- Guided senior developers into their first leadership roles as they mentored junior developers and took on increased architectural and managerial responsibility.
-- Spearheaded adoption of more formal project management processes across entire Engineering org.
-- Established bug triage processes across entire Engineering org and assisted in defining and establishing reporting procedures for the Customer Success teams.
+- As an IC, built the full lesson player architecture from the ground up: data structures for a lesson, and a player/editor architecture with reusable modules for adding new content types in the editor. Used ahead-of-its-time Webpack module splitting to colocate editor and display code in the same modules while shipping only display code to end users.
+- Directly managed all Frontend engineers in addition to leading all 3 cross-discipline product-facing pods spanning Backend and Data engineering disciplines — 7 FE engineers total, building a robust SPA utilizing React & Redux, deployed via docker to a Mesos+Marathon microservice cluster.
+- Promoted two senior engineers into their first Engineering Manager roles, becoming a manager of managers while delegating increased architectural and organizational responsibility.
+- Spearheaded adoption of more formal (agile) project management processes across entire Engineering org.
+- Established bug triage processes across entire Engineering org in collaboration with the Customer Success teams to improve reporting and intake procedures.
+- Maintained communication with executive stakeholders during product ideation and design phases.
 
 ---
 
@@ -118,13 +120,16 @@ Led team to emergency repair and scale of a legacy system from struggling to com
 **Dates:** Jun 2013 – Feb 2016 (2 yrs 9 mos)
 **Location:** New York City Metropolitan Area
 
-Performed primary engineering on software projects, assisted in hiring & growing team from 3 to 11 engineers while mentoring junior developers. Projects ranged from:
+Performed primary engineering on software projects, hired and grew team from 3 to 11 engineers as a boutique engineering consultancy while mentoring junior developers. Projects ranged from:
 
-- Large scale Python queue-based workers for tasks ranging from data collection to large scale batch OpenCV/Tesseract OCR analysis. Included Flask-based web applications for system interfaces.
+- Ensured high performance and on-time delivery for highly visible marketing projects for Google Zoo, including an interactive video builder for the Lay's "Do Us A Flavor" campaign and the Glade "Museum of Feelings" website.
+- Architected and built SPA e-commerce applications for clients, acting as their startup's first engineering team.
+- Large scale Python queue-based workers for tasks ranging from data collection to large scale batch OpenCV/Tesseract OCR analysis, including an interface to identify and correct failed scans. Included Flask-based web applications for system interfaces.
 - Single page application architecture in Backbone.Marionette, with a mind for high performance.
 - Single page application architecture in React + Flux, with efficient ES7 builds using Webpack and Babel.
+- Direct in-person client work to ensure project requirements were documented and needs were met.
 - Triage for projects with aggressive deadlines.
-- Project planning and engineering specification documentation.
+- Project planning and engineering specification documentation, from initial specs through weekly check-ins.
 
 ---
 
@@ -145,7 +150,7 @@ Consultant and contractor for various companies such as:
 **Dates:** Feb 2012 – May 2013 (1 yr 4 mos)
 **Location:** Addison, TX
 
-Core developer on SplashCube and Splash Media U as well as other various new project initiatives. Maintained server infrastructure consuming data from 5 social networks on anywhere from an hourly to a near-realtime basis for hundreds of accounts, utilizing queue-based architectures to increase throughput and resiliency. Helped implement and maintain bleeding-edge techniques for clean and high quality codebases, from Composer, Vagrant, and Puppet for consistent developer environments; to Fabric for deployment automation.
+Core developer on SplashCube and Splash Media U as well as other various new project initiatives. Built and maintained application and server infrastructure consuming data from 5 social networks on anywhere from an hourly to a near-realtime basis for hundreds of accounts, utilizing queue-based architectures to increase throughput and resiliency. Refactored frontend to use Backbone.js and developed streaming services and consumption using Node.js and Socket.io. Helped implement and maintain bleeding-edge techniques for clean and high quality codebases, from Composer, Vagrant, and Puppet for consistent developer environments; to Fabric for deployment automation.
 
 ---
 
@@ -154,7 +159,7 @@ Core developer on SplashCube and Splash Media U as well as other various new pro
 **Dates:** Mar 2011 – Jan 2012 (11 mos)
 **Location:** Irving, TX
 
-- Developed an Addy-award winning Movie Memory Wall for AMC Theaters use in public spaces like an Emmy Awards booth, Comicon after-party, etc.
+- Built an ADDY award winning interactive Movie Memory Wall using Python & JavaScript for AMC Theatres, for use in booths at public events such as their Comic-Con San Diego after-party and the 2011 Emmy Awards.
 - Worked on other various interactive experiments and pitches.
 
 **Media:** AMC Stubs Memory Wall (2011 ADDY Award Winner) — Built the ADDY Award Winning AMC Stubs Memory Wall.
@@ -173,7 +178,7 @@ Open source Twitter client for Desktop and WebOS devices (both the Palm Pre and 
 
 **Dates:** Sep 2010 – Mar 2011 (7 mos)
 
-Develop and maintain web presence using Zend Framework, Symfony DI, and Doctrine 2.0. Helped migrate storage to Amazon S3. Maintained front-end interactivity with jQuery and integrated authentication with Facebook connect. Ensured site scaled with spikes in traffic during events such as the NFL Experience 2011. Developed mobile experience using jQuery Mobile, enabling the registering and viewing of videos and photos from iPhone, Android, and WebOS devices.
+Develop and maintain web presence using Zend Framework, Symfony DI, and Doctrine 2.0. Helped migrate storage to Amazon S3. Maintained front-end interactivity with jQuery and integrated authentication with Facebook connect. Developed new product features and ensured site scaled with spikes in traffic during events such as the NFL Super Bowl Experience 2011. Developed mobile experience using jQuery Mobile, enabling the registering and viewing of videos and photos from iPhone, Android, and WebOS devices.
 
 ---
 
